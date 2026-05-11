@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Golden Corral Buffet Prices 2026</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+    }
+
+    body{
+      font-family:'Poppins', sans-serif;
+      background:#f5f7fa;
+      color:#222;
+      line-height:1.7;
+    }
+
+    .hero{
+      background:linear-gradient(135deg,#ff9800,#ff5722);
+      color:#fff;
+      padding:80px 20px;
+      text-align:center;
+    }
+
+    .hero h1{
+      font-size:48px;
+      margin-bottom:20px;
+      font-weight:700;
+    }
+
+    .hero p{
+      max-width:900px;
+      margin:auto;
+      font-size:18px;
+    }
+
+    .container{
+      width:90%;
+      max-width:1200px;
+      margin:50px auto;
+    }
+
+    .section{
+      background:#fff;
+      padding:40px;
+      margin-bottom:35px;
+      border-radius:18px;
+      box-shadow:0 8px 25px rgba(0,0,0,0.08);
+      transition:0.3s;
+    }
+
+    .section:hover{
+      transform:translateY(-5px);
+    }
+
+    .section h2{
+      color:#ff5722;
+      margin-bottom:20px;
+      font-size:32px;
+      border-left:6px solid #ff9800;
+      padding-left:15px;
+    }
+
+    .section h3{
+      margin-top:25px;
+      margin-bottom:15px;
+      color:#333;
+    }
+
+    p{
+      margin-bottom:18px;
+    }
+
+    ul{
+      margin-left:20px;
+      margin-bottom:20px;
+    }
+
+    ul li{
+      margin-bottom:10px;
+    }
+
+    table{
+      width:100%;
+      border-collapse:collapse;
+      margin-top:20px;
+      overflow:hidden;
+      border-radius:12px;
+    }
+
+    table th{
+      background:#ff5722;
+      color:#fff;
+      padding:15px;
+      text-align:left;
+    }
+
+    table td{
+      padding:15px;
+      border-bottom:1px solid #ddd;
+    }
+
+    table tr:nth-child(even){
+      background:#f9f9f9;
+    }
+
+    .cards{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:25px;
+      margin-top:25px;
+    }
+
+    .card{
+      background:#fff4ef;
+      padding:25px;
+      border-radius:15px;
+      box-shadow:0 4px 15px rgba(0,0,0,0.05);
+      transition:0.3s;
+    }
+
+    .card:hover{
+      background:#ffefe7;
+      transform:translateY(-5px);
+    }
+
+    .card h4{
+      color:#ff5722;
+      margin-bottom:15px;
+      font-size:22px;
+    }
+
+    .highlight{
+      background:#fff3cd;
+      padding:20px;
+      border-left:5px solid #ff9800;
+      border-radius:10px;
+      margin-top:20px;
+    }
+
+    .footer{
+      background:#222;
+      color:#fff;
+      text-align:center;
+      padding:30px 20px;
+      margin-top:50px;
+    }
+
+    .btn{
+      display:inline-block;
+      margin-top:20px;
+      background:#ff5722;
+      color:#fff;
+      padding:14px 30px;
+      border-radius:50px;
+      text-decoration:none;
+      transition:0.3s;
+      font-weight:600;
+    }
+
+    .btn:hover{
+      background:#e64a19;
+    }
+
+    @media(max-width:768px){
+      .hero h1{
+        font-size:34px;
+      }
+
+      .section{
+        padding:25px;
+      }
+
+      .section h2{
+        font-size:26px;
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>Golden Corral Buffet Prices 2026</h1>
+    <p>
+      Explore the latest Golden Corral breakfast, lunch, and dinner buffet prices,
+      menu items, family meal costs, seafood specials, desserts, and money-saving deals.
+    </p>
+
+    <a href="#" class="btn">View Full Menu</a>
+  </section>
+
+  <div class="container">
+
+    <!-- Intro -->
+    <section class="section">
+      <h2>About Golden Corral</h2>
+
+      <p>
+        Golden Corral is one of the most popular buffet restaurant chains in America.
+        It is famous for offering unlimited food at affordable prices along with a huge
+        variety of dishes for breakfast, lunch, and dinner.
+      </p>
+
+      <p>
+        Families, seniors, students, and large groups often visit Golden Corral because
+        of its budget-friendly buffet system and wide food selection.
+      </p>
+
+      <div class="highlight">
+        In 2026, Golden Corral continues to attract customers with updated buffet menus,
+        family meals, seafood specials, desserts, and catering options.
+      </div>
+    </section>
+
+    <!-- Breakfast -->
+    <section class="section">
+      <h2>Breakfast Buffet Prices</h2>
+
+      <p>
+        Golden Corral breakfast is considered one of the best affordable breakfast buffets
+        in the USA. Breakfast is usually served on weekends from 8:00 AM to 11:00 AM.
+      </p>
+
+      <h3>Popular Breakfast Items</h3>
+
+      <div class="cards">
+        <div class="card">
+          <h4>Pancakes & Waffles</h4>
+          <p>Freshly prepared sweet breakfast favorites.</p>
+        </div>
+
+        <div class="card">
+          <h4>Eggs & Bacon</h4>
+          <p>Scrambled eggs, sausage, bacon, and omelets.</p>
+        </div>
+
+        <div class="card">
+          <h4>Pastries & Fruits</h4>
+          <p>Fresh fruits, biscuits, pastries, and gravy.</p>
+        </div>
+      </div>
+
+      <table>
+        <tr>
+          <th>Category</th>
+          <th>Estimated Price</th>
+        </tr>
+
+        <tr>
+          <td>Adults</td>
+          <td>$10.99 – $12.99</td>
+        </tr>
+
+        <tr>
+          <td>Seniors</td>
+          <td>Around $10.99</td>
+        </tr>
+
+        <tr>
+          <td>Kids</td>
+          <td>Around $8.99</td>
+        </tr>
+      </table>
+    </section>
+
+    <!-- Lunch -->
+    <section class="section">
+      <h2>Lunch Buffet Prices</h2>
+
+      <p>
+        Lunch is served from around 11:00 AM to 4:00 PM at most locations.
+        Many customers prefer lunch because it includes a large selection
+        of hot meals and desserts at a lower price than dinner.
+      </p>
+
+      <h3>Lunch Buffet Includes</h3>
+
+      <ul>
+        <li>Fried chicken</li>
+        <li>Salad bar</li>
+        <li>Soups</li>
+        <li>Ice cream</li>
+        <li>Pasta</li>
+        <li>Vegetables</li>
+        <li>Desserts</li>
+      </ul>
+
+      <table>
+        <tr>
+          <th>Group</th>
+          <th>Estimated Price</th>
+        </tr>
+
+        <tr>
+          <td>Adults</td>
+          <td>$11.49 – $14.99</td>
+        </tr>
+
+        <tr>
+          <td>Seniors</td>
+          <td>Around $10.99</td>
+        </tr>
+
+        <tr>
+          <td>Kids</td>
+          <td>Around $8.99</td>
+        </tr>
+      </table>
+    </section>
+
+    <!-- Dinner -->
+    <section class="section">
+      <h2>Dinner Buffet Prices</h2>
+
+      <p>
+        Dinner buffet is the premium dining option at Golden Corral.
+        Dinner usually starts after 4:00 PM and includes additional
+        menu items not available during lunch hours.
+      </p>
+
+      <h3>Dinner Menu Highlights</h3>
+
+      <div class="cards">
+        <div class="card">
+          <h4>Hand-Carved Steak</h4>
+          <p>Freshly grilled premium steak cuts.</p>
+        </div>
+
+        <div class="card">
+          <h4>Seafood Specials</h4>
+          <p>Butterfly shrimp and seafood favorites.</p>
+        </div>
+
+        <div class="card">
+          <h4>Comfort Foods</h4>
+          <p>Mac and cheese, meatloaf, and fried chicken.</p>
+        </div>
+      </div>
+
+      <table>
+        <tr>
+          <th>Group</th>
+          <th>Estimated Price</th>
+        </tr>
+
+        <tr>
+          <td>Adults</td>
+          <td>$14.99 – $18.99</td>
+        </tr>
+
+        <tr>
+          <td>Seniors</td>
+          <td>Around $15.99</td>
+        </tr>
+
+        <tr>
+          <td>Kids</td>
+          <td>Around $12.99</td>
+        </tr>
+      </table>
+    </section>
+
+    <!-- Specials -->
+    <section class="section">
+      <h2>Seafood & Steak Specials</h2>
+
+      <p>
+        Golden Corral frequently introduces limited-time seafood and steak menus
+        during holidays and seasonal events.
+      </p>
+
+      <ul>
+        <li>Sirloin steak</li>
+        <li>Crispy butterfly shrimp</li>
+        <li>Two side dishes</li>
+        <li>Warm rolls with honey butter</li>
+      </ul>
+
+      <div class="highlight">
+        These specials are usually available after 4:00 PM at selected locations.
+      </div>
+    </section>
+
+    <!-- Desserts -->
+    <section class="section">
+      <h2>Pizza, Desserts & Side Dishes</h2>
+
+      <h3>Popular Pizza Options</h3>
+
+      <ul>
+        <li>Pepperoni Pizza</li>
+        <li>Cheese Pizza</li>
+        <li>Specialty Hand-Tossed Pizzas</li>
+      </ul>
+
+      <h3>Favorite Desserts</h3>
+
+      <div class="cards">
+        <div class="card">
+          <h4>Cakes & Brownies</h4>
+          <p>Chocolate cake, brownies, and carrot cake.</p>
+        </div>
+
+        <div class="card">
+          <h4>Ice Cream</h4>
+          <p>Unlimited soft-serve ice cream flavors.</p>
+        </div>
+
+        <div class="card">
+          <h4>Pies & Pudding</h4>
+          <p>Apple pie, banana pudding, and cheesecake.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Healthy Options -->
+    <section class="section">
+      <h2>Healthy Food Options</h2>
+
+      <p>
+        Customers trying to eat healthier can still enjoy many low-calorie
+        and nutritious foods at Golden Corral.
+      </p>
+
+      <ul>
+        <li>Grilled chicken</li>
+        <li>Fresh salad</li>
+        <li>Steamed broccoli</li>
+        <li>Fresh fruit</li>
+        <li>Baked fish</li>
+        <li>Green vegetables</li>
+      </ul>
+    </section>
+
+    <!-- Family Costs -->
+    <section class="section">
+      <h2>Golden Corral Family Meal Costs</h2>
+
+      <table>
+        <tr>
+          <th>Family Size</th>
+          <th>Estimated Cost</th>
+        </tr>
+
+        <tr>
+          <td>Family of 4 Breakfast</td>
+          <td>$35 – $45</td>
+        </tr>
+
+        <tr>
+          <td>Family of 4 Lunch</td>
+          <td>$40 – $55</td>
+        </tr>
+
+        <tr>
+          <td>Family of 4 Dinner</td>
+          <td>$50 – $70</td>
+        </tr>
+      </table>
+
+      <p style="margin-top:15px;">
+        Drinks may cost extra at most locations.
+      </p>
+    </section>
+
+    <!-- Discounts -->
+    <section class="section">
+      <h2>Deals & Discounts</h2>
+
+      <p>
+        Customers can save money by using rewards programs and seasonal discounts.
+      </p>
+
+      <ul>
+        <li>Join the Good as Gold Club</li>
+        <li>Use birthday coupons</li>
+        <li>Visit during lunch hours</li>
+        <li>Use Early Bird specials</li>
+        <li>Purchase holiday gift cards</li>
+        <li>Check military discounts</li>
+      </ul>
+    </section>
+
+    <!-- Conclusion -->
+    <section class="section">
+      <h2>Final Thoughts</h2>
+
+      <p>
+        Golden Corral Buffet Prices 2026 continue to provide excellent value
+        for families and buffet lovers looking for affordable all-you-can-eat dining.
+      </p>
+
+      <ul>
+        <li>Affordable pricing</li>
+        <li>Huge food variety</li>
+        <li>Family-friendly atmosphere</li>
+        <li>Unlimited desserts and side dishes</li>
+        <li>Seasonal specials and discounts</li>
+      </ul>
+
+      <div class="highlight">
+        Before visiting, always confirm prices and timings with your nearest
+        Golden Corral location because menu items and hours may vary.
+      </div>
+    </section>
+
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>© 2026 Golden Corral Buffet Prices Guide | Designed with Modern UI/UX</p>
+  </footer>
+
+</body>
+</html>
